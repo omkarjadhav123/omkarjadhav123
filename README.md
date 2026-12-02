@@ -1,10 +1,10 @@
 <!-- ===================== HEADER ===================== -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Omkar%20Jadhav&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Developer%20%E2%80%A2%20Builder%20%E2%80%A2%20Lifelong%20Learner&descAlignY=58&descSize=20" alt="header" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Omkar%20Jadhav&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Web%20Developer%20%E2%80%A2%20India&descAlignY=58&descSize=20" alt="header" width="100%"/>
 
 <a href="https://github.com/omkarjadhav123">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hi+there!+I'm+Omkar+%F0%9F%91%8B;I+love+building+things+with+code;Always+learning%2C+always+shipping+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Hi+there!+I'm+Omkar+Jadhav+%F0%9F%91%8B;A+passionate+Full+Stack+Web+Developer;Building+E-commerce+with+the+MERN+stack+%F0%9F%9A%80" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -19,23 +19,21 @@
 
 ## 👨‍💻 About Me
 
-- 🔭 Currently working on: **_add your current project here_**
-- 🌱 Currently learning: **_add what you're learning_**
-- 🤝 Looking to collaborate on: **_open-source / side projects_**
-- 💬 Ask me about: **_your favourite topics_**
-- ⚡ Fun fact: **_add something fun_**
+- 🔭 I'm currently working on **E-commerce**
+- 🌱 I'm currently learning **MERN stack**
+- 💬 Ask me about **Full Stack development**
+- 📫 How to reach me: **omkarjadhavq336@gmail.com**
+- ⚡ Fun fact: **I am a full stack dev**
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Languages & Tools
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,python,java,cpp,mysql,mongodb,git,github,vscode,linux&perline=8" alt="tech stack"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,tailwind,react,redux,nodejs,express,mongodb,mysql,python,java,c,cpp,figma,photoshop,postman&perline=9" alt="tech stack"/>
 
 </div>
-
-> Edit the `i=` list above to match your stack. Full icon list: [skillicons.dev](https://skillicons.dev)
 
 ---
 
@@ -68,7 +66,9 @@
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=omkarjadhav123&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&column=7" alt="Trophies"/>
+<a href="https://github.com/ryo-ma/github-profile-trophy">
+  <img src="https://github-profile-trophy.vercel.app/?username=omkarjadhav123&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&column=7" alt="Trophies"/>
+</a>
 
 </div>
 
@@ -87,7 +87,7 @@
 
 ## 🚀 Featured Projects
 
-<!-- Replace REPO_NAME_1, REPO_NAME_2... with your actual repository names. -->
+<!-- Replace REPO_NAME_1 ... REPO_NAME_4 with your actual repository names. -->
 
 <div align="center">
 
@@ -113,15 +113,14 @@
 
 <div align="center">
 
+<a href="https://www.linkedin.com/in/omkar-jadhav-86971b209"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://leetcode.com/omkarjadhav123"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
+<a href="mailto:omkarjadhavq336@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="https://github.com/omkarjadhav123"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-<a href="https://www.linkedin.com/in/YOUR_LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:YOUR_EMAIL@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://twitter.com/YOUR_HANDLE"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter"/></a>
-<a href="https://YOUR_PORTFOLIO.com"><img src="https://img.shields.io/badge/Portfolio-0f2027?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
 
 <br/><br/>
 
-⭐ _If you like my work, consider starring a repo — it keeps me motivated!_
+⭐ _If you like my work, consider starring a repo!_
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" alt="footer" width="100%"/>
 
